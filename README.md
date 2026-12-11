@@ -1,39 +1,40 @@
-![HyperOS-Recents · 1.0](cover.svg)
+<p align="center"><img src="cover.svg" width="680" alt="HyperOS Recents cover"></p>
 
-# HyperOS-Recents
+# HyperOS Recents — iOS-style task switcher appearance
 
-[Русский](#русский) · [English](#english) · **[Релиз / Release 1.0](https://github.com/mchipta/HyperOS-Recents/releases/tag/v1.0)** · [SHA-256](SHA256SUMS.txt)
+Restyles the stock Recents view without replacing its controls. This is not a performance patch.
 
-## Русский
+[![GitHub stars](https://img.shields.io/github/stars/mchipta/HyperOS-Recents?style=flat&color=5c70d6)](https://github.com/mchipta/HyperOS-Recents/stargazers)
 
-> Оформление штатного экрана «Недавние» в стиле iOS.
+**[Download APK](https://github.com/mchipta/HyperOS-Recents/releases/latest)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
 
-Меняет оформление штатного окна, а не заменяет переключатель приложений. Это не фикс производительности.
+## Install & activate
 
-**Установка**
+1. Install the **APK** from [Release assets](https://github.com/mchipta/HyperOS-Recents/releases/latest) as an Android app.
+2. In **LSPosed → Modules**, enable **HyperOS Recents** and select only `com.miui.home`.
+3. Restart the launcher and open Recents with your usual gesture or button. Test without another Recents skin first.
 
-Установи APK, включи его в LSPosed и выбери только `com.miui.home`. Перезапусти лаунчер и открой «Недавние». При первой проверке лучше не совмещать несколько модов оформления этого экрана.
+## Compatibility & rollback
 
-Целевая сборка: Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0, MiuiHome RELEASE-7.50.06.2593-09011655. Совместимость с другими лаунчерами не подтверждена.
+**Target:** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. MiuiHome: `RELEASE-7.50.06.2593-09011655`. Other builds are not confirmed.
 
-Откат: Отключи этот модуль в LSPosed и перезапусти нужный процесс или телефон.
+**Rollback:** Disable this module in LSPosed and reboot.
 
-mchipta. Независимый проект, не связан с Xiaomi или Apple.
+<details>
+<summary><strong>Русская версия</strong></summary>
 
----
+Меняет вид штатных «Недавних», не заменяя их управление. Это не фикс просадок кадров.
 
-## English
+**Установка и активация**
 
-> An iOS-inspired look for the stock Recents screen.
+1. Установи **APK** из [Assets релиза](https://github.com/mchipta/HyperOS-Recents/releases/latest) как обычное приложение.
+2. В **LSPosed → Модули** включи **HyperOS Recents** и отметь только `com.miui.home`.
+3. Перезапусти лаунчер и открой «Недавние» привычным жестом или кнопкой. Сначала проверь без других модов оформления этого экрана.
 
-Restyles the existing launcher surface rather than replacing the task switcher. It is not a performance patch.
+**Совместимость.** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. MiuiHome: `RELEASE-7.50.06.2593-09011655`. Другие сборки не подтверждены.
 
-**Installation**
+**Откат.** Отключи этот модуль в LSPosed и перезагрузи телефон.
 
-Install the APK, enable it in LSPosed, and select only `com.miui.home`. Restart the launcher, then open Recents. Avoid stacking multiple Recents appearance mods during the first test.
+</details>
 
-Target: Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0, MiuiHome RELEASE-7.50.06.2593-09011655. Other launcher builds are not confirmed.
-
-Rollback: Disable this module in LSPosed and restart the affected process or reboot.
-
-mchipta. Independent project, not affiliated with Xiaomi or Apple.
+[Changelog](CHANGELOG.md) · [SHA-256 checksums](SHA256SUMS.txt)
