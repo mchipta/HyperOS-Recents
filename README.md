@@ -1,6 +1,10 @@
+# HyperOS Recents — iOS-style task switcher appearance
+
+**[English](#english) · [Русская версия](#русская-версия)**
+
 <p align="center"><img src="cover.svg" width="680" alt="HyperOS Recents cover"></p>
 
-# HyperOS Recents — iOS-style task switcher appearance
+## English
 
 Restyles the stock Recents view without replacing its controls. This is not a performance patch.
 
@@ -26,8 +30,9 @@ Restyles the stock Recents view without replacing its controls. This is not a pe
 
 **Rollback:** Disable this module in LSPosed and reboot.
 
-<details>
-<summary><strong>Русская версия</strong></summary>
+---
+
+## Русская версия
 
 Меняет вид штатных «Недавних», не заменяя их управление. Это не фикс просадок кадров.
 
@@ -40,8 +45,6 @@ Restyles the stock Recents view without replacing its controls. This is not a pe
 **Совместимость.** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. MiuiHome: `RELEASE-7.50.06.2593-09011655`. Другие сборки не подтверждены.
 
 **Откат.** Отключи этот модуль в LSPosed и перезагрузи телефон.
-
-</details>
 
 [Changelog](CHANGELOG.md) · [SHA-256 checksums](SHA256SUMS.txt)
 
