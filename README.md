@@ -8,6 +8,12 @@ Restyles the stock Recents view without replacing its controls. This is not a pe
 
 **[Download APK](https://github.com/mchipta/HyperOS-Recents/releases/latest)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
 
+## Preview
+
+<p align="center"><img src="preview.svg" width="700" alt="RECENTS illustrative preview, not a device screenshot"></p>
+
+*Illustration of the feature, not a screenshot from a device.*
+
 ## Install & activate
 
 1. Install the **APK** from [Release assets](https://github.com/mchipta/HyperOS-Recents/releases/latest) as an Android app.
@@ -38,3 +44,7 @@ Restyles the stock Recents view without replacing its controls. This is not a pe
 </details>
 
 [Changelog](CHANGELOG.md) · [SHA-256 checksums](SHA256SUMS.txt)
+
+## More modules
+
+[App Library](https://github.com/mchipta/HyperOS-App-Library) · [Dock Glass](https://github.com/mchipta/HyperOS-Dock-Glass) · [Jiggle](https://github.com/mchipta/HyperOS-Jiggle) · **[Full module catalog](https://github.com/mchipta/HyperOS-Mod-Atlas)**
