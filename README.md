@@ -4,7 +4,7 @@
 
 **[English](#english) · [Русская версия](#русская-версия)**
 
-<p align="center"><img src="cover.svg" width="680" alt="HyperOS Recents cover"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/mchipta/HyperOS-Lab/main/covers/recents.jpg" width="680" alt="HyperOS Recents cover"></p>
 
 ## English
 
@@ -12,7 +12,7 @@ Restyles the stock Recents view without replacing its controls. This is not a pe
 
 [![GitHub stars](https://img.shields.io/github/stars/mchipta/HyperOS-Recents?style=flat&color=5c70d6)](https://github.com/mchipta/HyperOS-Recents/stargazers)
 
-**[Download APK](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
+**[Download APK](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Lab)
 
 ## Preview
 
@@ -22,7 +22,7 @@ Restyles the stock Recents view without replacing its controls. This is not a pe
 
 ## Install & activate
 
-1. Install the **APK** from [Release assets](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13) as an Android app.
+1. Install the **APK** from [Release assets](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13) as an Android app.
 2. In **LSPosed → Modules**, enable **HyperOS Recents** and select only `com.miui.home`.
 3. Restart the launcher and open Recents with your usual gesture or button. Test without another Recents skin first.
 
@@ -38,7 +38,7 @@ Restyles the stock Recents view without replacing its controls. This is not a pe
 
 **Установка и активация**
 
-1. Установи **APK** из [Assets релиза](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13) как обычное приложение.
+1. Установи **APK** из [Assets релиза](https://github.com/mchipta/HyperOS-Lab/releases/tag/ru-2026.12.13) как обычное приложение.
 2. В **LSPosed → Модули** включи **HyperOS Recents** и отметь только `com.miui.home`.
 3. Перезапусти лаунчер и открой «Недавние» привычным жестом или кнопкой. Сначала проверь без других модов оформления этого экрана.
 
@@ -48,6 +48,6 @@ Restyles the stock Recents view without replacing its controls. This is not a pe
 
 ## More modules
 
-[App Library](https://github.com/mchipta/HyperOS-App-Library) · [Dock Glass](https://github.com/mchipta/HyperOS-Dock-Glass) · [Jiggle](https://github.com/mchipta/HyperOS-Jiggle) · **[Full module catalog](https://github.com/mchipta/HyperOS-Mod-Atlas)**
+[App Library](https://github.com/mchipta/HyperOS-App-Library) · [Dock Glass](https://github.com/mchipta/HyperOS-Dock-Glass) · [Jiggle](https://github.com/mchipta/HyperOS-Jiggle) · **[Full module catalog](https://github.com/mchipta/HyperOS-Lab)**
 
 **Tested on / Проверялось на:** Redmi Note 14 Pro 4G, HyperOS Global `OS4.0.2.0.XOFMIXM`; MiuiHome `RELEASE-7.50.06.2593-09011655`.
