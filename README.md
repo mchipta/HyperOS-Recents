@@ -1,7 +1,5 @@
 # HyperOS Recents — iOS-style task switcher appearance
 
-**[Standard APKs for existing ru.mchipta installations](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13)** · Обычные APK для обновления поверх прежней версии.
-
 [![Telegram channel — HyperOS Lab](https://img.shields.io/badge/Telegram-Channel-229ED9?style=flat-square&logo=telegram&logoColor=white)](https://t.me/hyperoslab_mods) [![Telegram chat — HyperOS Lab Chat](https://img.shields.io/badge/Telegram-Chat-167DB0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/hyperoslab_chat)
 
 **[English](#english) · [Русская версия](#русская-версия)**
